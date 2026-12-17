@@ -1,0 +1,429 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CV | Erlangga Dali Saputra</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #e5e5e5;
+    font-family: 'Montserrat', sans-serif;
+    color: #292929;
+    padding: 35px 15px;
+}
+
+.cv-container {
+    max-width: 850px;
+    margin: auto;
+    background: #fff;
+    display: grid;
+    grid-template-columns: 290px 1fr;
+    min-height: 1050px;
+    box-shadow: 0 12px 40px rgba(0,0,0,0.15);
+}
+
+/* LEFT SIDE */
+.sidebar {
+    background: #202326;
+    color: #f5f5f5;
+    padding: 40px 28px;
+}
+
+.photo-frame {
+    width: 190px;
+    height: 230px;
+    margin: 0 auto 35px;
+    border: 3px solid #a8a8a8;
+    padding: 6px;
+    position: relative;
+}
+
+.photo-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    background: #383c40;
+}
+
+.sidebar-title {
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: #c5c5c5;
+    text-transform: uppercase;
+    margin-bottom: 17px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #62666a;
+}
+
+.contact-item {
+    margin-bottom: 18px;
+}
+
+.contact-item small {
+    display: block;
+    font-size: 9px;
+    color: #a9adb0;
+    letter-spacing: 2px;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+}
+
+.contact-item p {
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.sidebar-section {
+    margin-top: 42px;
+}
+
+.skill {
+    margin-bottom: 20px;
+}
+
+.skill p {
+    font-size: 12px;
+    margin-bottom: 9px;
+}
+
+.skill-bar {
+    height: 5px;
+    background: #55595d;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.skill-level {
+    height: 100%;
+    background: #c3c5c6;
+    width: 85%;
+}
+
+/* RIGHT SIDE */
+.main-content {
+    padding: 65px 42px;
+}
+
+.top-label {
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: #777;
+    font-weight: 700;
+    margin-bottom: 17px;
+}
+
+.name {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    line-height: 1.2;
+    color: #202326;
+    margin-bottom: 12px;
+}
+
+.profession {
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #777;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.line {
+    width: 55px;
+    height: 3px;
+    background: #292d30;
+    margin: 32px 0;
+}
+
+.section {
+    margin-bottom: 42px;
+}
+
+.section-heading {
+    font-size: 13px;
+    letter-spacing: 2.5px;
+    font-weight: 800;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    color: #242729;
+}
+
+.section-heading::after {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 1px;
+    background: #dedede;
+    margin-top: 12px;
+}
+
+.profile-text {
+    font-size: 12px;
+    line-height: 2;
+    color: #555;
+    text-align: justify;
+}
+
+.experience {
+    border-left: 2px solid #292d30;
+    padding-left: 20px;
+    position: relative;
+}
+
+.experience::before {
+    content: "";
+    position: absolute;
+    left: -6px;
+    top: 4px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #292d30;
+}
+
+.experience h3 {
+    font-size: 14px;
+    margin-bottom: 7px;
+}
+
+.experience .period {
+    font-size: 10px;
+    letter-spacing: 1px;
+    color: #888;
+    margin-bottom: 12px;
+}
+
+.experience p {
+    font-size: 12px;
+    line-height: 1.9;
+    color: #555;
+}
+
+.highlight {
+    margin-top: 25px;
+    padding: 20px;
+    background: #f2f2f2;
+    border-left: 3px solid #292d30;
+}
+
+.highlight h3 {
+    font-size: 12px;
+    margin-bottom: 9px;
+    letter-spacing: 1px;
+}
+
+.highlight p {
+    font-size: 11px;
+    color: #666;
+    line-height: 1.8;
+}
+
+.footer {
+    margin-top: 65px;
+    padding-top: 15px;
+    border-top: 1px solid #ddd;
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #999;
+    text-align: right;
+}
+
+@media (max-width: 650px) {
+    body {
+        padding: 10px;
+    }
+
+    .cv-container {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        padding: 35px 30px;
+    }
+
+    .main-content {
+        padding: 40px 30px;
+    }
+
+    .name {
+        font-size: 32px;
+    }
+
+    .photo-frame {
+        width: 175px;
+        height: 215px;
+    }
+}
+
+@media print {
+    body {
+        padding: 0;
+        background: white;
+    }
+
+    .cv-container {
+        box-shadow: none;
+        max-width: 100%;
+    }
+
+    .sidebar {
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="cv-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="photo-frame">
+            <!-- GANTI LINK FOTO DI BAWAH INI -->
+            <img src="LINK-FOTO-KAMU-DI-SINI"
+                 alt="Foto Erlangga Dali Saputra">
+        </div>
+
+        <div class="sidebar-title">Personal Details</div>
+
+        <div class="contact-item">
+            <small>Full Name</small>
+            <p>Erlangga Dali Saputra</p>
+        </div>
+
+        <div class="contact-item">
+            <small>Age</small>
+            <p>18 Years Old</p>
+        </div>
+
+        <div class="contact-item">
+            <small>Location</small>
+            <p>Bandung, Indonesia</p>
+        </div>
+
+        <div class="sidebar-section">
+            <div class="sidebar-title">Core Skills</div>
+
+            <div class="skill">
+                <p>Mechanical Skills</p>
+                <div class="skill-bar">
+                    <div class="skill-level"></div>
+                </div>
+            </div>
+
+            <div class="skill">
+                <p>Motorcycle Maintenance</p>
+                <div class="skill-bar">
+                    <div class="skill-level"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="sidebar-section">
+            <div class="sidebar-title">Personal Values</div>
+            <div class="contact-item">
+                <p>Responsible</p>
+            </div>
+            <div class="contact-item">
+                <p>Hardworking</p>
+            </div>
+            <div class="contact-item">
+                <p>Practical Problem Solving</p>
+            </div>
+        </div>
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <div class="top-label">CURRICULUM VITAE / 2026</div>
+
+        <h1 class="name">
+            ERLANGGA<br>
+            DALI SAPUTRA
+        </h1>
+
+        <p class="profession">
+            Mechanical Enthusiast
+        </p>
+
+        <div class="line"></div>
+
+        <section class="section">
+            <h2 class="section-heading">01 — About Me</h2>
+
+            <p class="profile-text">
+                Saya merupakan pribadi yang memiliki ketertarikan
+                dalam bidang mekanik, khususnya perawatan dan
+                perbaikan sepeda motor. Saya senang mempelajari
+                hal-hal teknis, memahami cara kerja mesin, serta
+                mencari solusi terhadap berbagai permasalahan.
+                Saya memiliki semangat untuk terus mengembangkan
+                keterampilan, pengalaman, dan kemampuan diri.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2 class="section-heading">02 — Organization</h2>
+
+            <div class="experience">
+                <h3>Ketua Karang Taruna</h3>
+                <div class="period">1 YEAR OF LEADERSHIP</div>
+
+                <p>
+                    Memimpin dan mengoordinasikan kegiatan
+                    organisasi selama satu tahun, bekerja sama
+                    dengan anggota, serta ikut bertanggung jawab
+                    dalam pelaksanaan berbagai kegiatan
+                    kemasyarakatan.
+                </p>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2 class="section-heading">03 — Expertise</h2>
+
+            <div class="experience">
+                <h3>Motorcycle Mechanic</h3>
+
+                <p>
+                    Memiliki kemampuan dalam memperbaiki,
+                    memeriksa, dan melakukan perawatan sepeda
+                    motor serta memahami dasar-dasar mekanik.
+                </p>
+            </div>
+
+            <div class="highlight">
+                <h3>MY PRINCIPLE</h3>
+                <p>
+                    "Work with dedication, learn with purpose,
+                    and let actions speak louder than words."
+                </p>
+            </div>
+        </section>
+
+        <div class="footer">
+            ERLANGGA DALI SAPUTRA — PERSONAL PROFILE
+        </div>
+
+    </main>
+
+</div>
+
+</body>
+</html>
